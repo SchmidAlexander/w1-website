@@ -1,6 +1,38 @@
 {
   "bilder": [
     {
+      "bild": "/img/uploads/luftansicht.jpg",
+      "text": "Die W1 Ski Lounge von oben im tief verschneiten Winterwald"
+    },
+    {
+      "bild": "/img/uploads/volle-hütte.jpg",
+      "text": "Volle Sonnenterrasse an einem perfekten Skitag"
+    },
+    {
+      "bild": "/img/uploads/pistenraupen-tag.png",
+      "text": "Unsere Pistenraupen vor dem imposanten Bergpanorama"
+    },
+    {
+      "bild": "/img/uploads/nacht_pistenraupen.jpg",
+      "text": "Pistenraupe bei der Nachtarbeit im verschneiten Wald"
+    },
+    {
+      "text": "Mit den Tourenski abends hinauf zur Hütte",
+      "bild": "/img/uploads/nacht-skitour.jpg"
+    },
+    {
+      "bild": "/img/uploads/neuschnee_hütte.jpg",
+      "text": "Die Hütte nach einer Nacht voller Neuschnee"
+    },
+    {
+      "bild": "/img/uploads/rehe_wiese.jpg",
+      "text": "Besuch von Rehen auf der Wiese neben der Hütte"
+    },
+    {
+      "bild": "/img/uploads/sommer_blumen.jpg",
+      "text": "Sommer auf der Terrasse, Blumen in voller Blüte"
+    },
+    {
       "bild": "img/nacht-ehrwalder-moos.jpg",
       "text": "Die beleuchtete Piste beim Nachtskilauf, gesehen vom Ehrwalder Moos"
     },
@@ -61,20 +93,8 @@
       "text": "Holzhirsch am lodernden Feuer zur blauen Stunde"
     },
     {
-      "bild": "/img/uploads/luftansicht.jpg",
-      "text": "Die W1 Ski Lounge von oben im tief verschneiten Winterwald"
-    },
-    {
-      "bild": "/img/uploads/nacht_pistenraupen.jpg",
-      "text": "Pistenraupe bei der Nachtarbeit im verschneiten Wald"
-    },
-    {
       "text": "Die Hütte bei Nacht mit wärmender Feuerschale",
       "bild": "/img/uploads/nacht-feuerschale.jpg"
-    },
-    {
-      "text": "Mit den Tourenski abends hinauf zur Hütte",
-      "bild": "/img/uploads/nacht-skitour.jpg"
     }
   ]
 }
